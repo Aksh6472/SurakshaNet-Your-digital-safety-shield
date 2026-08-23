@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyze Content — SurakshaNet</title>
+    <meta name="description" content="Submit suspicious text, URLs, screenshots, images, audio, or video for AI-powered scam detection and deepfake analysis.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+    <div class="bg-mesh"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-text">SurakshaNet</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="analyze.html" class="active">Analyze</a></li>
+                <li><a href="history.html">History</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="page-content">
+        <div class="container" style="max-width: 720px;">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h1 style="font-family: var(--font-heading); font-size: 32px; font-weight: 700; margin-bottom: 8px;">
+                    Analyze Suspicious Content
+                </h1>
+                <p style="color: var(--text-secondary); font-size: 15px;">
+                    Select the type of content and submit it for AI-powered analysis
+                </p>
+            </div>
+
+            <div class="glass-card">
+                <!-- Content Type Selector -->
+                <div class="input-group">
+                    <label>What type of content do you want to check?</label>
+                    <div class="type-selector" id="type-selector">
+                        <div class="type-option selected" data-type="text" id="type-text">
+                            <span class="icon">📝</span>
+                            <span class="label">Text Message</span>
+                        </div>
+                        <div class="type-option" data-type="url" id="type-url">
+                            <span class="icon">🔗</span>
+                            <span class="label">URL / Link</span>
+                        </div>
+                        <div class="type-option" data-type="screenshot" id="type-screenshot">
+                            <span class="icon">📸</span>
+                            <span class="label">Screenshot</span>
+                        </div>
+                        <div class="type-option" data-type="image" id="type-image">
+                            <span class="icon">🖼️</span>
+                            <span class="label">Image</span>
+                        </div>
+                        <div class="type-option" data-type="audio" id="type-audio">
+                            <span class="icon">🎵</span>
+                            <span class="label">Audio</span>
+                        </div>
+                        <div class="type-option" data-type="video" id="type-video">
+                            <span class="icon">🎬</span>
+                            <span class="label">Video</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Input (visible by default) -->
+                <div class="input-area" id="input-text" style="display: block;">
+                    <div class="input-group">
+                        <label for="text-input">Paste the suspicious message</label>
+                        <textarea id="text-input" placeholder="Paste the suspicious message here...&#10;&#10;Example: Dear Customer, your KYC has expired. Update immediately at http://sbi-kyc-update.com or your account will be blocked within 24 hours."></textarea>
+                    </div>
+                </div>
+
+                <!-- URL Input -->
+                <div class="input-area" id="input-url" style="display: none;">
+                    <div class="input-group">
+                        <label for="url-input">Enter the suspicious URL</label>
+                        <input type="url" id="url-input" placeholder="https://suspicious-website.com/login">
+                    </div>
+                </div>
+
+                <!-- File Upload (for screenshot, image, audio, video) -->
+                <div class="input-area" id="input-file" style="display: none;">
+                    <div class="input-group">
+                        <label id="file-label">Upload file</label>
+                        <div class="file-upload" id="file-drop-zone">
+                            <div class="upload-icon" id="upload-icon">📁</div>
+                            <p>Drag & drop or <strong>click to browse</strong></p>
+                            <p class="file-types" id="file-types-hint">Supported formats: JPEG, PNG, WebP</p>
+                            <input type="file" id="file-input" style="display: none;">
+                        </div>
+                        <div id="file-preview" style="display: none; margin-top: 12px; padding: 12px; background: var(--bg-secondary); border-radius: var(--border-radius-sm);">
+                            <p style="font-size: 14px; color: var(--text-primary);" id="file-name"></p>
+                            <p style="font-size: 12px; color: var(--text-muted);" id="file-size"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Language Selector -->
+                <div class="input-group">
+                    <label for="language-select">Language</label>
+                    <select id="language-select" style="width: 100%; padding: 12px 16px; border-radius: var(--border-radius-sm); background: var(--bg-secondary); border: 1px solid var(--border-color); color: var(--text-primary); font-family: var(--font-body); font-size: 14px;">
+                        <option value="auto">Auto-detect</option>
+                        <option value="en">English</option>
+                        <option value="hi">हिंदी (Hindi)</option>
+                        <option value="ta">தமிழ் (Tamil)</option>
+                        <option value="te">తెలుగు (Telugu)</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <button class="btn btn-primary btn-lg" style="width: 100%; margin-top: 8px;" id="analyze-btn">
+                    🔍 Analyze Now
+                </button>
+
+                <p style="text-align: center; margin-top: 16px; font-size: 12px; color: var(--text-muted);">
+                    🔒 Your content is analyzed anonymously and not stored permanently.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="spinner"></div>
+        <p class="loading-text" id="loading-text">Analyzing your content...</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>SurakshaNet — Built with ❤️ for the <a href="https://ai.google.dev/" target="_blank">Google AI Hackathon 2026</a></p>
+        </div>
+    </footer>
+
+    <!-- Accessibility Toggle -->
+    <button class="accessibility-toggle" id="accessibility-toggle" title="Toggle Accessibility Mode" aria-label="Toggle accessibility mode">♿</button>
+
+    <script src="js/app.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/session.js"></script>
+</body>
+</html>
