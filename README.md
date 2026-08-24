@@ -1,10 +1,9 @@
 <div align="center">
 
-# 🛡️ SurakshaNet — Your Digital Safety Shield
+SurakshaNet — Your Digital Safety Shield
 
 ### AI-Powered Trust & Safety · Scam Detection · Deepfake Shield
 
-[![Google AI Hackathon](https://img.shields.io/badge/Google%20AI-Hackathon%202026-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Gemini API](https://img.shields.io/badge/Powered%20by-Gemini%20API-8E75B2?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemini-api)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
@@ -16,13 +15,13 @@
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 Build an AI-powered, citizen-facing platform that accepts suspicious text, URLs, screenshots, images, audio, and video, and returns a **0–100 risk score** with **plain-language red flags** and **one recommended action**. Every feature in this repository serves this single objective.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -61,7 +60,7 @@ Build an AI-powered, citizen-facing platform that accepts suspicious text, URLs,
 
 ---
 
-## 🔬 Technology Stack
+## Technology Stack
 
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
@@ -82,15 +81,15 @@ Build an AI-powered, citizen-facing platform that accepts suspicious text, URLs,
 
 ---
 
-## 📋 Features
+## Features
 
 ### Content Analysis (6 Types)
-- **📝 Text** — Detects urgency language, impersonation, payment fraud, OTP scams, reward scams
-- **🔗 URL** — Safe Browsing lookup, typosquat detection, bank/government domain verification
-- **📸 Screenshot** — OCR extraction → text pipeline reuse with visual context
-- **🖼️ Image** — Face detection + deepfake artifact analysis (lighting, compression, blending)
-- **🎵 Audio** — Parallel transcription + voice-clone spectral analysis
-- **🎬 Video** — Frame sampling + image pipeline reuse + audio extraction
+- **Text** — Detects urgency language, impersonation, payment fraud, OTP scams, reward scams
+- ** URL** — Safe Browsing lookup, typosquat detection, bank/government domain verification
+- ** Screenshot** — OCR extraction → text pipeline reuse with visual context
+- ** Image** — Face detection + deepfake artifact analysis (lighting, compression, blending)
+- ** Audio** — Parallel transcription + voice-clone spectral analysis
+- ** Video** — Frame sampling + image pipeline reuse + audio extraction
 
 ### Intelligence
 - **Composite Risk Score** — Weighted ensemble across all signals (0-100)
@@ -99,14 +98,14 @@ Build an AI-powered, citizen-facing platform that accepts suspicious text, URLs,
 - **BigQuery Corpus** — Known scam pattern matching as secondary signal
 
 ### Accessibility & Privacy
-- **🔊 Voice Playback** — Localized verdict read aloud via Cloud TTS
-- **🌍 Multilingual** — English, Hindi, Tamil, Telugu + Hinglish support
-- **♿ Accessibility Mode** — Larger text, auto-playback, simplified layout
-- **🔒 Privacy-First** — No login, 24h media TTL, no PII storage, consent-before-report
+- **Voice Playback** — Localized verdict read aloud via Cloud TTS
+- ** Multilingual** — English, Hindi, Tamil, Telugu + Hinglish support
+- ** Accessibility Mode** — Larger text, auto-playback, simplified layout
+- ** Privacy-First** — No login, 24h media TTL, no PII storage, consent-before-report
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -152,7 +151,7 @@ docker-compose up --build
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 SurakshaNet/
@@ -185,7 +184,7 @@ SurakshaNet/
 
 ---
 
-## 🔐 Privacy & Security Principles
+##  Privacy & Security Principles
 
 | Rule | Enforcement |
 |------|-------------|
@@ -199,7 +198,7 @@ SurakshaNet/
 
 ---
 
-## 🌐 Supported Languages
+## Supported Languages
 
 | Language | Status | Template Review |
 |----------|--------|----------------|
@@ -213,7 +212,7 @@ SurakshaNet/
 
 ---
 
-## 📊 API Reference
+##  API Reference
 
 See the full [API Contract](docs/api-contract.md) for details.
 
@@ -252,7 +251,7 @@ See the full [API Contract](docs/api-contract.md) for details.
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 - [Architecture & Design Decisions](docs/architecture.md)
 - [API Contract](docs/api-contract.md)
@@ -264,7 +263,7 @@ See the full [API Contract](docs/api-contract.md) for details.
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all tests
@@ -279,7 +278,7 @@ python -m pytest tests/test_result_aggregator.py -v
 
 ---
 
-## 🚢 Deployment
+##  Deployment
 
 See [scripts/](scripts/) for automated GCP setup and deployment:
 
@@ -297,7 +296,7 @@ python scripts/load_seed_data.py
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Read [PLANNING.md](PLANNING.md) before touching code
 2. Check every feature against the [scope list](PLANNING.md#scope)
@@ -307,7 +306,7 @@ python scripts/load_seed_data.py
 
 ---
 
-## 📄 License
+##  License
 
 This project is built for the Google AI Hackathon 2026.
 
@@ -315,7 +314,7 @@ This project is built for the Google AI Hackathon 2026.
 
 <div align="center">
 
-**Built with ❤️ using Google AI technologies**
+**Built using Google AI technologies**
 
 [Gemini API](https://ai.google.dev/) · [Vertex AI](https://cloud.google.com/vertex-ai) · [Firebase](https://firebase.google.com/) · [Cloud Run](https://cloud.google.com/run)
 
